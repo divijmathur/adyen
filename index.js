@@ -1,9 +1,9 @@
 const express = require("express");
 const path = require("path");
-const hbs = require("express-handlebars");
+const { engine: hbs } = require("express-handlebars");
 const dotenv = require("dotenv");
 const morgan = require("morgan");
-const { uuid } = require("uuidv4");
+const { randomUUID: uuid } = require("node:crypto");
 const { Client, Config, CheckoutAPI } = require("@adyen/api-library");
 
 // init app
